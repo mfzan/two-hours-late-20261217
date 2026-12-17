@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = 'Boss, my phone was charging on a cable plugged into nothing, so no alarm. I am coming now and will stay late.'
+ENTRY = "Boss, my phone charged all night on a cable plugged into nothing—no alarm, just shame. I'm coming now and staying two hours late."
 
 
 def main(output_path="/output/entry.txt"):
